@@ -1,0 +1,5 @@
+{
+  "name": "Veo 3 Video Studio",
+  "description": "Một ứng dụng tạo video chuyên nghiệp sử dụng mô hình Google Veo 3.1, hỗ trợ tạo từ văn bản, ảnh tham chiếu và tùy chỉnh chất lượng cao.",
+  "requestFramePermissions": []
+}
